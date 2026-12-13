@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on creating AI integrated applications.<br>👯 I’m looking to collaborate on Data Science related projects.<br>🤝 I’m looking for help with DSA and System Design.<br>🌱 I’m currently learning DSA and System Design.<br>💬 Ask me about my projects and new ideas.<br>⚡ Fun fact : I enjoy both action and strategy games,  I am into both fast-paced excitement and careful planning!<br>
+🔭 I’m currently working on creating AI integrated applications.<br>👯 I’m looking to collaborate on Data Science related projects.<br>🌱 I’m currently learning DevOps and System Design.<br>💬 Ask me about my projects and new ideas.<br>⚡ Fun fact : I enjoy both action and strategy games,  I am into both fast-paced excitement and careful planning!<br>
 
 
 ## 🌐 Socials:
